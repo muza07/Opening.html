@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Grand Opening - White Gold Elegant</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffffff, #f5f5dc);
+      animation: bgMove 15s infinite ease-in-out;
+      background-size: 300% 300%;
+    }
+
+    @keyframes bgMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.9);
+      border: 2px solid #d4af37; /* gold border */
+      border-radius: 20px;
+      box-shadow: 0 6px 15px rgba(212, 175, 55, 0.4);
+      padding: 30px;
+      width: 380px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .card img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #d4af37;
+      margin-bottom: 20px;
+    }
+
+    .card h2 {
+      font-size: 32px;
+      color: #d4af37;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .card h3 {
+      color: #333;
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #666;
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    .highlight {
+      color: #b8860b;
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .card a button {
+      background: linear-gradient(to right, #d4af37, #f0e68c); /* elegant gold */
+      color: white;
+      font-weight: bold;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: all 0.3s ease-in-out;
+    }
+
+    .card a button:hover {
+      background: linear-gradient(to right, #f5c518, #ffd700);
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    
+    <h2>GRAND OPENING</h2>
+    <h3>You're Invited!</h3>
+    <p>Join us on <strong>August 8th</strong> for our special launch celebration and exclusive deals.</p>
+    <div class="highlight">✨ 50% OFF on All Products ✨</div>
+    <a href="https://www.amazon.in" target="_blank">
+      <button>SHOP NOW</button>
+    </a>
+  </div>
+</body>
+</html>
